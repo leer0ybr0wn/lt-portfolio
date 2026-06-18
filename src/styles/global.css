@@ -1,0 +1,103 @@
+@import url('./variables.css');
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	height: 100%;
+	scroll-behavior: smooth;
+}
+
+body {
+	height: 100%;
+	font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+	line-height: 1.25;
+	margin: 0;
+	background: #000;
+	color: #ccc;
+}
+
+h1 {
+	font-size: 3rem;
+	line-height: 1;
+	&::after {
+		content: '';
+		display: block;
+		width: 5rem;
+		height: 0.5rem;
+		background-color: var(--primary-red);
+		clip-path: polygon(0 0, 100% 0, calc(100% - 5px) 100%, 0% 100%);
+		margin-top: 0.75rem;
+	}
+}
+
+h2 {
+	font-size: 2rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	color: #eee;
+	margin-top: 0;
+}
+
+p {
+	margin-top: 0;
+}
+
+img,
+video {
+	max-width: 100%;
+	height: auto;
+}
+
+section {
+	padding: 3rem 0;
+}
+
+ul {
+	list-style: none;
+	padding: 0;
+}
+
+a {
+	display: inline-block;
+}
+
+a:link,
+a:visited {
+	color: inherit;
+	text-decoration: none;
+}
+
+a:hover,
+a.btn-cta {
+	color: #fff;
+}
+
+p a:hover {
+	color: var(--primary-red);
+}
+
+button {
+	border: none;
+	background: none;
+	cursor: pointer;
+	font-size: unset;
+	font-family: inherit;
+	padding: 0;
+	color: inherit;
+}
+
+hr {
+	border: none;
+	height: 1px;
+	background-color: currentColor;
+	margin-block: 1rem;
+	opacity: 0.5;
+}

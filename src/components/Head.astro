@@ -1,0 +1,47 @@
+---
+import '../styles/global.css'
+
+const {
+	title = 'Front End Developer | Lee Taylor',
+	description = 'Front end development portfolio showcasing my skills and projects. I am a front end developer with experience in HTML, CSS, JavaScript, and modern frameworks like Svelte and Vue.',
+	robots = 'index, follow',
+	schema = null,
+} = Astro.props
+---
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>{title}</title>
+	<meta name="description" content={description} />
+	<meta name="robots" content={robots} />
+	<meta name="generator" content={Astro.generator} />
+
+	<meta property="og:site_name" content="Lee Taylor Developer" />
+	<meta property="og:type" content="website" />
+	<meta property="og:image" content="https://utdhub.uk/img/og-home.jpg" />
+
+	<meta property="og:title" content={title} />
+	<meta property="og:description" content={description} />
+	<meta property="og:url" content={Astro.url.href} />
+
+	<link rel="canonical" href={Astro.url.href} />
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+	<link rel="icon" href="/favicon.png" type="image/png" />
+	<link rel="icon" href="/favicon.ico" sizes="48x48" />
+
+	<script type="application/ld+json" is:inline>
+		{
+			"@context": "https://schema.org",
+			"@type": "WebSite",
+			"name": "Lee Taylor Developer",
+			"url": "https://leeroybrown.uk/",
+			"publisher": {
+				"@type": "Organization",
+				"name": "Lee Taylor Developer",
+				"url": "https://leeroybrown.uk/"
+			}
+		}
+	</script>
+	{schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+</head>

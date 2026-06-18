@@ -1,0 +1,51 @@
+---
+// Animated logo
+---
+
+<svg id="main-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 378.41 432">
+		<defs>
+			<style>
+				#main-logo {
+					display: block;
+					opacity: 0.75;
+				}
+				#main-logo:hover {
+					opacity: 1;
+				}
+				#main-logo .transition {
+					transition: all 0.15s ease-in-out;
+					transform-box: fill-box;
+					transform-origin: center;
+				}
+				#main-logo .stroke {
+					stroke: #fff;
+					stroke-width: 8px;
+				}
+				#main-logo #line {
+					opacity: 0;
+				}
+				#main-logo #cube {
+					fill: #000;
+				}
+				#main-logo #face {
+					fill: #222;
+				}
+				.logo:hover #main-logo #cube {
+					fill: #db164d;
+				}
+				.logo:hover #main-logo #line {
+					opacity: 1;
+				}
+				.logo:hover #main-logo #face {
+					transform: translate(-86.6px, 50px);
+					fill: #db164d;
+				}
+			</style>
+		</defs>
+		<g>
+			<path fill="#fff" d="M189.21,432c-2.76,0-5.52-.71-8-2.14L8,329.86c-4.95-2.86-8-8.14-8-13.86V116c0-5.72,3.05-11,8-13.86L181.21,2.14c2.48-1.43,5.24-2.14,8-2.14s5.52.71,8,2.14l173.21,100c4.95,2.86,8,8.14,8,13.86v200c0,5.72-3.05,11-8,13.86l-173.21,100c-2.48,1.43-5.24,2.14-8,2.14Z" />
+			<polygon id="cube" class="transition" points="16 116 16 316 189.21 416 362.41 316 362.41 116 189.21 16 16 116"/>
+			<line id="line" class="stroke transition" x1="189.57" y1="215.58" x2="362.57" y2="115.58"/>
+			<polygon id="face" class="stroke transition" points="102.6 66 102.6 266 275.81 366 275.81 366 275.81 166 102.6 66"/>
+		</g>
+		</svg>
