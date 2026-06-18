@@ -1,0 +1,11 @@
+{
+	"$schema": "https://json.schemastore.org/prettierrc",
+	"printWidth": 160,
+	"semi": false,
+	"tabWidth": 4,
+	"useTabs": true,
+	"singleQuote": true,
+	"singleAttributePerLine": false,
+	"trailingComma": "es5",
+	"plugins": ["prettier-plugin-astro"]
+}
